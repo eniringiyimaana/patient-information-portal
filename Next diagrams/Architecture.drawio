@@ -1,0 +1,211 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="UICT Library System Architecture" id="library-architecture">
+    <mxGraphModel dx="1737" dy="1051" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" value="&lt;b&gt;UICT Library Chatbot - System Architecture&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="700" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation-layer" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontStyle=1;startSize=30;" value="&lt;b&gt;PRESENTATION LAYER&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="1320" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="web-client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;shadow=1;" value="&lt;b&gt;Web Client&lt;/b&gt;&lt;br&gt;(React.js/Vue.js)&lt;br&gt;Chatbot Interface" vertex="1">
+          <mxGeometry height="60" width="160" x="100" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile-client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;shadow=1;" value="&lt;b&gt;Mobile Client&lt;/b&gt;&lt;br&gt;(React Native)&lt;br&gt;Mobile App" vertex="1">
+          <mxGeometry height="60" width="160" x="320" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="responsive-web" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;shadow=1;" value="&lt;b&gt;Responsive Web&lt;/b&gt;&lt;br&gt;(HTML5/CSS3)&lt;br&gt;Mobile-Friendly" vertex="1">
+          <mxGeometry height="60" width="160" x="540" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;shadow=1;" value="&lt;b&gt;API Gateway&lt;/b&gt;&lt;br&gt;(RESTful APIs)&lt;br&gt;Authentication/Authorization" vertex="1">
+          <mxGeometry height="60" width="180" x="760" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="application-layer" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;startSize=30;" value="&lt;b&gt;APPLICATION LAYER&lt;/b&gt;" vertex="1">
+          <mxGeometry height="360" width="1320" x="40" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="core-services" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;startSize=25;" value="&lt;b&gt;Core Services&lt;/b&gt;" vertex="1">
+          <mxGeometry height="300" width="600" x="80" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="chatbot-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;Chatbot Service&lt;/b&gt;&lt;br&gt;• Question Processing&lt;br&gt;• Intent Recognition&lt;br&gt;• Response Generation" vertex="1">
+          <mxGeometry height="80" width="160" x="110" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="faq-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;FAQ Service&lt;/b&gt;&lt;br&gt;• Search FAQ Database&lt;br&gt;• Keyword Matching&lt;br&gt;• Category Filtering" vertex="1">
+          <mxGeometry height="80" width="160" x="320" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;AI Integration Service&lt;/b&gt;&lt;br&gt;• Gemini API Integration&lt;br&gt;• AI Response Handling&lt;br&gt;• Fallback Management" vertex="1">
+          <mxGeometry height="80" width="160" x="530" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;Admin Service&lt;/b&gt;&lt;br&gt;• User Management&lt;br&gt;• FAQ Management&lt;br&gt;• System Configuration" vertex="1">
+          <mxGeometry height="80" width="160" x="110" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;Analytics Service&lt;/b&gt;&lt;br&gt;• Usage Tracking&lt;br&gt;• Report Generation&lt;br&gt;• Performance Metrics" vertex="1">
+          <mxGeometry height="80" width="160" x="320" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="logging-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;shadow=1;align=left;spacing=8;" value="&lt;b&gt;Logging Service&lt;/b&gt;&lt;br&gt;• Interaction Logging&lt;br&gt;• Audit Trail&lt;br&gt;• Error Tracking" vertex="1">
+          <mxGeometry height="80" width="160" x="530" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="data-layer" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;startSize=30;" value="&lt;b&gt;DATA LAYER&lt;/b&gt;" vertex="1">
+          <mxGeometry height="200" width="1320" x="40" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql-db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;shadow=1;" value="&lt;b&gt;MySQL Database&lt;/b&gt;&lt;br&gt;• users&lt;br&gt;• categories&lt;br&gt;• faqs&lt;br&gt;• logs&lt;br&gt;• unanswered_questions" vertex="1">
+          <mxGeometry height="120" width="180" x="200" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;shadow=1;" value="&lt;b&gt;Cache Layer&lt;/b&gt;&lt;br&gt;• Redis/Memcached&lt;br&gt;• Session Storage&lt;br&gt;• Frequently Asked FAQs" vertex="1">
+          <mxGeometry height="120" width="180" x="450" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="file-storage" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;shadow=1;" value="&lt;b&gt;File Storage&lt;/b&gt;&lt;br&gt;• User Uploads&lt;br&gt;• Reports&lt;br&gt;• Export Files" vertex="1">
+          <mxGeometry height="120" width="180" x="700" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="external-layer" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;startSize=30;" value="&lt;b&gt;EXTERNAL SERVICES&lt;/b&gt;" vertex="1">
+          <mxGeometry height="140" width="1320" x="40" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="gemini-ai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;shadow=1;" value="&lt;b&gt;Gemini AI API&lt;/b&gt;&lt;br&gt;Google Gemini AI&lt;br&gt;Natural Language Processing" vertex="1">
+          <mxGeometry height="70" width="180" x="200" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="email-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;shadow=1;" value="&lt;b&gt;Email Service&lt;/b&gt;&lt;br&gt;Notifications&lt;br&gt;Alerts" vertex="1">
+          <mxGeometry height="70" width="180" x="450" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="sms-service" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;shadow=1;" value="&lt;b&gt;SMS Service&lt;/b&gt;&lt;br&gt;Mobile Notifications&lt;br&gt;Alerts" vertex="1">
+          <mxGeometry height="70" width="180" x="700" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="conn-web-api" edge="1" parent="1" source="web-client" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="api-gateway" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="190" />
+            </Array>
+            <mxPoint x="180" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-mobile-api" edge="1" parent="1" source="mobile-client" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="api-gateway" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="190" />
+            </Array>
+            <mxPoint x="400" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-responsive-api" edge="1" parent="1" source="responsive-web" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="api-gateway" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="190" />
+            </Array>
+            <mxPoint x="620" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-chatbot" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="chatbot-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="190" y="240" />
+              <mxPoint x="190" y="320" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-faq" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="faq-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="400" y="240" />
+              <mxPoint x="400" y="320" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-ai" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="ai-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="610" y="240" />
+              <mxPoint x="610" y="320" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-admin" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="admin-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="190" y="240" />
+              <mxPoint x="190" y="440" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-analytics" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="analytics-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="400" y="240" />
+              <mxPoint x="400" y="440" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-api-logging" edge="1" parent="1" source="api-gateway" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="logging-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="240" />
+              <mxPoint x="610" y="240" />
+              <mxPoint x="610" y="440" />
+            </Array>
+            <mxPoint x="850" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-services-mysql" edge="1" parent="1" source="core-services" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="mysql-db" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="640" />
+            </Array>
+            <mxPoint x="380" y="580" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-services-cache" edge="1" parent="1" source="core-services" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;dashed=1;" target="cache" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="640" />
+            </Array>
+            <mxPoint x="380" y="580" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-services-file" edge="1" parent="1" source="core-services" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;dashed=1;" target="file-storage" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="640" />
+            </Array>
+            <mxPoint x="380" y="580" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-ai-gemini" edge="1" parent="1" source="ai-service" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="gemini-ai" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="880" />
+              <mxPoint x="290" y="880" />
+            </Array>
+            <mxPoint x="610" y="520" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-admin-email" edge="1" parent="1" source="admin-service" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;dashed=1;" target="email-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="880" />
+              <mxPoint x="540" y="880" />
+            </Array>
+            <mxPoint x="190" y="520" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn-admin-sms" edge="1" parent="1" source="admin-service" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;dashed=1;" target="sms-service" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="880" />
+              <mxPoint x="790" y="880" />
+            </Array>
+            <mxPoint x="270" y="520" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,363 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="HMIS Flowchart - No Crossings" id="0">
+    <mxGraphModel dx="1133" dy="685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="User Login" vertex="1">
+          <mxGeometry height="50" width="160" x="560" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="role-check" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="Check User Role" vertex="1">
+          <mxGeometry height="80" width="210" x="535" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-start-role" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="role-check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;fontStyle=1;" value="Patient" vertex="1">
+          <mxGeometry height="40" width="120" x="100" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-patient" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="160" as="sourcePoint" />
+            <mxPoint x="220" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-patient-label" connectable="0" parent="edge-role-patient" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Patient" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patient-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-dash" edge="1" parent="1" source="patient-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-book" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Book Appointment" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-book" edge="1" parent="1" source="patient-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-records" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="View Medical Records" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-records" edge="1" parent="1" source="patient-book" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="View Lab Results" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-lab" edge="1" parent="1" source="patient-records" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-lab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-prescriptions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="View Prescriptions" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-prescriptions" edge="1" parent="1" source="patient-lab" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-prescriptions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-patient-end" edge="1" parent="1" source="patient-prescriptions" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="patient-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;fontStyle=1;" value="Doctor" vertex="1">
+          <mxGeometry height="40" width="120" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-doctor" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="160" as="sourcePoint" />
+            <mxPoint x="500" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-doctor-label" connectable="0" parent="edge-role-doctor" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Doctor" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctor-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-dash" edge="1" parent="1" source="doctor-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-appointments" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="View Appointments" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-appointments" edge="1" parent="1" source="doctor-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-appointments">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-medical" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Create Medical Record" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-medical" edge="1" parent="1" source="doctor-appointments" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-medical">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-prescriptions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Manage Prescriptions" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-prescriptions" edge="1" parent="1" source="doctor-medical" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-prescriptions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Request Lab Tests" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-lab" edge="1" parent="1" source="doctor-prescriptions" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-lab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-discharge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Create Discharge Summary" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-discharge" edge="1" parent="1" source="doctor-lab" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-discharge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="350" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctor-end" edge="1" parent="1" source="doctor-discharge" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="doctor-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;" value="Nurse" vertex="1">
+          <mxGeometry height="40" width="120" x="660" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-nurse" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="745" y="160" as="sourcePoint" />
+            <mxPoint x="780" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-nurse-label" connectable="0" parent="edge-role-nurse" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Nurse" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nurse-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-dash" edge="1" parent="1" source="nurse-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-vitals" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Record Vital Signs" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-vitals" edge="1" parent="1" source="nurse-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-vitals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-notes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Create Nursing Notes" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-notes" edge="1" parent="1" source="nurse-vitals" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-notes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-care" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Manage Patient Care" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-care" edge="1" parent="1" source="nurse-notes" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-care">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="View Lab Results" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-lab" edge="1" parent="1" source="nurse-care" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-lab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="640" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-nurse-end" edge="1" parent="1" source="nurse-lab" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="nurse-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;" value="Lab Technician" vertex="1">
+          <mxGeometry height="40" width="140" x="940" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-lab" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="745" y="160" as="sourcePoint" />
+            <mxPoint x="1010" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-lab-label" connectable="0" parent="edge-role-lab" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Lab" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint x="77" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-dash" edge="1" parent="1" source="lab-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-requests" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="View Test Requests" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-requests" edge="1" parent="1" source="lab-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-requests">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-process" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Process Test" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-process" edge="1" parent="1" source="lab-requests" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-process">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-results" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Enter Lab Results" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-results" edge="1" parent="1" source="lab-process" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-verify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Verify Results" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-verify" edge="1" parent="1" source="lab-results" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="930" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-lab-end" edge="1" parent="1" source="lab-verify" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="lab-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontStyle=1;" value="Administrator" vertex="1">
+          <mxGeometry height="40" width="140" x="1180" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-admin" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="745" y="160" as="sourcePoint" />
+            <mxPoint x="1250" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-admin-label" connectable="0" parent="edge-role-admin" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Admin" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint x="221" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="admin-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-dash" edge="1" parent="1" source="admin-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-users" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Manage Users" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-users" edge="1" parent="1" source="admin-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-appointments" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Manage Appointments" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-appointments" edge="1" parent="1" source="admin-users" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-appointments">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-settings" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="System Settings" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-settings" edge="1" parent="1" source="admin-appointments" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-settings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-reports" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Generate Reports" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-reports" edge="1" parent="1" source="admin-settings" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="1170" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-end" edge="1" parent="1" source="admin-reports" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="admin-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pharmacist-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;fontStyle=1;" value="Pharmacist" vertex="1">
+          <mxGeometry height="40" width="120" x="250" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-pharmacist" edge="1" parent="1" source="role-check" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-label">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="170" as="sourcePoint" />
+            <mxPoint x="310" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-pharmacist-label" connectable="0" parent="edge-role-pharmacist" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Pharmacy" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pharmacist-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-pharmacist-dash" edge="1" parent="1" source="pharmacist-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pharmacist-prescriptions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="View Prescriptions" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-pharmacist-prescriptions" edge="1" parent="1" source="pharmacist-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-prescriptions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pharmacist-dispense" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Dispense Medication" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-pharmacist-dispense" edge="1" parent="1" source="pharmacist-prescriptions" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-dispense">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pharmacist-inventory" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Update Inventory" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-pharmacist-inventory" edge="1" parent="1" source="pharmacist-dispense" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-inventory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pharmacist-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-pharmacist-end" edge="1" parent="1" source="pharmacist-inventory" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="pharmacist-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="records-label" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;" value="Records Officer" vertex="1">
+          <mxGeometry height="40" width="140" x="600" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-role-records" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="636" y="200" as="sourcePoint" />
+            <mxPoint x="626.0034782608698" y="875.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-role-records-label" connectable="0" parent="edge-role-records" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Records" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="records-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="View Dashboard" vertex="1">
+          <mxGeometry height="50" width="160" x="590" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-records-dash" edge="1" parent="1" source="records-label" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="records-dashboard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="records-manage" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Manage Medical Records" vertex="1">
+          <mxGeometry height="50" width="160" x="590" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-records-manage" edge="1" parent="1" source="records-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="records-manage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="records-archive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Archive Records" vertex="1">
+          <mxGeometry height="50" width="160" x="590" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-records-archive" edge="1" parent="1" source="records-manage" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="records-archive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="records-reports" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Generate Reports" vertex="1">
+          <mxGeometry height="50" width="160" x="590" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-records-reports" edge="1" parent="1" source="records-archive" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="records-reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="records-end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Logout" vertex="1">
+          <mxGeometry height="50" width="160" x="590" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-records-end" edge="1" parent="1" source="records-reports" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;rounded=0;" target="records-end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,227 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="UICT Library Sequence Diagram" id="library-sequence">
+    <mxGraphModel dx="1372" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" value="&lt;b&gt;UICT Library Chatbot - Sequence Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="700" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1;" value="&lt;b&gt;:Admin/Staff&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1090" width="159.31034482758622" x="1200.689655172414" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="student-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontStyle=1;" value="&lt;b&gt;:Student&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1090" width="136.55172413793105" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="system-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="&lt;b&gt;:Chatbot System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1090" width="159.31034482758622" x="313.1034482758621" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="faq-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontStyle=1;" value="&lt;b&gt;:FAQ Database&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1090" width="159.31034482758622" x="608.9655172413793" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" value="&lt;b&gt;:AI System&lt;br&gt;(Gemini)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1090" width="159.31034482758622" x="904.8275862068966" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="seq1-1" edge="1" parent="1" source="student-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="1. Ask Question">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="201.1111111111111" />
+            </Array>
+            <mxPoint x="108.27586206896552" y="201.1111111111111" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq1-2" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="faq-line" value="2. Search FAQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665.8620689655173" y="261.66666666666663" />
+            </Array>
+            <mxPoint x="381.3793103448276" y="261.66666666666663" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq1-3" edge="1" parent="1" source="faq-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="3. FAQ Results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="643.1034482758621" y="322.2222222222222" />
+            </Array>
+            <mxPoint x="682.9310344827586" y="322.2222222222222" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq2-1" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="student-line" value="4. Return Answer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="313.1034482758621" y="382.77777777777777" />
+            </Array>
+            <mxPoint x="370" y="382.77777777777777" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq2-2" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="5. Log Interaction">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="387.0689655172414" y="443.3333333333333" as="sourcePoint" />
+            <mxPoint x="387.0689655172414" y="491.77777777777777" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-1" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="ai-line" value="6. Query AI">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="961.7241379310345" y="564.4444444444443" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="564.4444444444443" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-2" edge="1" parent="1" source="ai-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="ai-line" value="7. Process Query">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="978.7931034482759" y="625" as="sourcePoint" />
+            <mxPoint x="978.7931034482759" y="673.4444444444445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-3" edge="1" parent="1" source="ai-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="ai-line" value="8. Generate Response">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="978.7931034482759" y="734" as="sourcePoint" />
+            <mxPoint x="978.7931034482759" y="782.4444444444443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-4" edge="1" parent="1" source="ai-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="9. AI Response">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="916.2068965517242" y="843" />
+            </Array>
+            <mxPoint x="961.7241379310345" y="843" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-5" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="student-line" value="10. Return Answer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="313.1034482758621" y="903.5555555555555" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="903.5555555555555" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-6" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="11. Log Interaction">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="387.0689655172414" y="964.1111111111111" as="sourcePoint" />
+            <mxPoint x="387.0689655172414" y="1012.5555555555555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq3-7" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;dashed=1;" target="admin-line" value="12. Store Unanswered">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1291.7241379310346" y="1073.111111111111" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="1073.111111111111" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-1" edge="1" parent="1" source="admin-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="13. Login">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="387.0689655172414" y="201.1111111111111" />
+            </Array>
+            <mxPoint x="1274.6551724137933" y="201.1111111111111" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-2" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="admin-line" value="14. Login Success">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1291.7241379310346" y="261.66666666666663" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="261.66666666666663" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-3" edge="1" parent="1" source="admin-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="15. Manage FAQs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="387.0689655172414" y="322.2222222222222" />
+            </Array>
+            <mxPoint x="1274.6551724137933" y="322.2222222222222" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-4" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="faq-line" value="16. Update FAQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665.8620689655173" y="382.77777777777777" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="382.77777777777777" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-5" edge="1" parent="1" source="faq-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="17. Update Success">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="643.1034482758621" y="443.3333333333333" />
+            </Array>
+            <mxPoint x="682.9310344827586" y="443.3333333333333" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq4-6" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="admin-line" value="18. FAQ Updated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1291.7241379310346" y="503.88888888888886" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="503.88888888888886" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-1" edge="1" parent="1" source="admin-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="19. View Unanswered">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="387.0689655172414" y="588.6666666666666" />
+            </Array>
+            <mxPoint x="1274.6551724137933" y="588.6666666666666" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-2" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="admin-line" value="20. Unanswered List">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1291.7241379310346" y="649.2222222222222" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="649.2222222222222" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-3" edge="1" parent="1" source="admin-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="21. Add to FAQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="387.0689655172414" y="709.7777777777777" />
+            </Array>
+            <mxPoint x="1274.6551724137933" y="709.7777777777777" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-4" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="faq-line" value="22. Save FAQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665.8620689655173" y="770.3333333333333" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="770.3333333333333" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-5" edge="1" parent="1" source="faq-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="system-line" value="23. Save Success">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="643.1034482758621" y="830.8888888888888" />
+            </Array>
+            <mxPoint x="682.9310344827586" y="830.8888888888888" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq5-6" edge="1" parent="1" source="system-line" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=orthogonalEdgeStyle;elbow=vertical;curved=0;rounded=0;fontSize=12;" target="admin-line" value="24. FAQ Added">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1291.7241379310346" y="891.4444444444443" />
+            </Array>
+            <mxPoint x="387.0689655172414" y="891.4444444444443" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="student-line" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;container=0;" value="" vertex="1">
+          <mxGeometry height="980.9999999999999" width="11.379310344827587" x="102.58620689655173" y="164.77777777777777" as="geometry" />
+        </mxCell>
+        <mxCell id="system-line" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;container=0;" value="" vertex="1">
+          <mxGeometry height="980.9999999999999" width="11.379310344827587" x="387.0689655172414" y="164.77777777777777" as="geometry" />
+        </mxCell>
+        <mxCell id="faq-line" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;container=0;" value="" vertex="1">
+          <mxGeometry height="980.9999999999999" width="11.379310344827587" x="682.9310344827586" y="164.77777777777777" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-line" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;container=0;" value="" vertex="1">
+          <mxGeometry height="980.9999999999999" width="11.379310344827587" x="978.7931034482759" y="164.77777777777777" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-line" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;container=0;" value="" vertex="1">
+          <mxGeometry height="980.9999999999999" width="11.379310344827587" x="1274.6551724137933" y="164.77777777777777" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

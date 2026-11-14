@@ -1,0 +1,225 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="UICT Library Activity Diagram" id="library-activity">
+    <mxGraphModel dx="2005" dy="1212" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" value="&lt;b&gt;UICT Library Chatbot - Activity Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="600" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="student-swimlane" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;startSize=30;" value="&lt;b&gt;Student&lt;/b&gt;" vertex="1">
+          <mxGeometry height="900" width="240" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="system-swimlane" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;startSize=30;" value="&lt;b&gt;Chatbot System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="900" width="320" x="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-swimlane" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;startSize=30;" value="&lt;b&gt;AI System (Gemini)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="900" width="280" x="680" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-swimlane" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;startSize=30;" value="&lt;b&gt;Admin / Staff&lt;/b&gt;" vertex="1">
+          <mxGeometry height="900" width="240" x="1000" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="145" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="student-open" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="Open Chatbot" vertex="1">
+          <mxGeometry height="45" width="140" x="90" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-start-open" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="student-open" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="student-type" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="Type Question" vertex="1">
+          <mxGeometry height="45" width="140" x="90" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-open-type" edge="1" parent="1" source="student-open" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="student-type" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="student-receive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="Receive Answer" vertex="1">
+          <mxGeometry height="45" width="140" x="90" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="student-feedback" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="Provide Feedback" vertex="1">
+          <mxGeometry height="45" width="140" x="90" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-receive-feedback" edge="1" parent="1" source="student-receive" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="student-feedback" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="ellipse;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="145" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-feedback-end" edge="1" parent="1" source="student-feedback" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="system-receive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Receive Question" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-student-type-system" edge="1" parent="1" source="student-type" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="system-receive" value="Question">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="302" />
+              <mxPoint x="280" y="212" />
+            </Array>
+            <mxPoint x="230" y="302" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-search" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Search FAQ Database" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-receive-search" edge="1" parent="1" source="system-receive" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-search" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="system-decision" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="FAQ Found?" vertex="1">
+          <mxGeometry height="60" width="130" x="375" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-search-decision" edge="1" parent="1" source="system-search" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-decision" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="system-faq-answer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Return FAQ Answer" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-decision-faq" edge="1" parent="1" source="system-decision" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-faq-answer" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="650" />
+            </Array>
+            <mxPoint x="440" y="430" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-ai-request" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Send to AI System" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-decision-ai" edge="1" parent="1" source="system-decision" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-ai-request" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="400" />
+              <mxPoint x="550" y="502" />
+            </Array>
+            <mxPoint x="505" y="400" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="system-ai-response" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Receive AI Response" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-request-response" edge="1" parent="1" source="system-ai-request" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="system-ai-response" value="AI Answer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="system-log" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Log Interaction" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-faq-answer-log" edge="1" parent="1" source="system-faq-answer" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-log" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-response-log" edge="1" parent="1" source="system-ai-response" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-log" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="system-return" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Return Answer" vertex="1">
+          <mxGeometry height="45" width="160" x="360" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-log-return" edge="1" parent="1" source="system-log" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="system-return" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-student" edge="1" parent="1" source="system-return" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="student-receive" value="Answer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="892" />
+              <mxPoint x="300" y="802" />
+            </Array>
+            <mxPoint x="360" y="892" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ai-receive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Receive Query" vertex="1">
+          <mxGeometry height="45" width="160" x="720" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-system-ai" edge="1" parent="1" source="system-ai-request" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="ai-receive" value="Query">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="502" />
+              <mxPoint x="650" y="502" />
+            </Array>
+            <mxPoint x="520" y="502" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ai-process" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Process Query" vertex="1">
+          <mxGeometry height="45" width="160" x="720" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-receive-process" edge="1" parent="1" source="ai-receive" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="ai-process" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-generate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Generate Response" vertex="1">
+          <mxGeometry height="45" width="160" x="720" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-process-generate" edge="1" parent="1" source="ai-process" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="ai-generate" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai-send" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="Send Response" vertex="1">
+          <mxGeometry height="45" width="160" x="720" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-generate-send" edge="1" parent="1" source="ai-generate" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="ai-send" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ai-system" edge="1" parent="1" source="ai-send" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;" target="system-ai-response" value="AI Answer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="772" />
+              <mxPoint x="650" y="602" />
+            </Array>
+            <mxPoint x="720" y="772" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="admin-login" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="Login" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="View Dashboard" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-login-dash" edge="1" parent="1" source="admin-login" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-dashboard" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-faqs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="Manage FAQs" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-dash-faqs" edge="1" parent="1" source="admin-dashboard" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-faqs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-unanswered" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="Review Unanswered" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-faqs-unanswered" edge="1" parent="1" source="admin-faqs" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-unanswered" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-reports" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="View Reports" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-unanswered-reports" edge="1" parent="1" source="admin-unanswered" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-reports" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-settings" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="System Settings" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-reports-settings" edge="1" parent="1" source="admin-reports" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-settings" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-logout" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" value="Logout" vertex="1">
+          <mxGeometry height="45" width="140" x="1050" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-settings-logout" edge="1" parent="1" source="admin-settings" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-logout" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-end" parent="1" style="ellipse;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1105" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-logout-end" edge="1" parent="1" source="admin-logout" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=12;" target="admin-end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-system-faqs" edge="1" parent="1" source="admin-faqs" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;fontSize=11;dashed=1;" target="system-search" value="Add/Edit FAQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="392" />
+              <mxPoint x="700" y="302" />
+            </Array>
+            <mxPoint x="1050" y="392" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

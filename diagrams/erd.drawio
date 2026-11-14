@@ -1,0 +1,557 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="wQhaga0zWy5grZYbuyHY" name="Page-1">
+    <mxGraphModel dx="2572" dy="2229" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1400" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="roles" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;fontSize=10;" value="roles" vertex="1">
+          <mxGeometry height="143.46924250127097" width="106.75771181508281" x="-743.9810426540284" y="-1380" as="geometry" />
+        </mxCell>
+        <mxCell id="roles-row1" parent="roles" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="106.75771181508281" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="roles-row1-pk" parent="roles-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="27.77251184834131" as="geometry">
+            <mxRectangle height="30" width="27.77251184834131" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roles-row1-text" parent="roles-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="78.9851999667415" x="27.77251184834131" as="geometry">
+            <mxRectangle height="30" width="78.9851999667415" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roles-row2" parent="roles" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="106.75771181508281" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="roles-row2-text" parent="roles-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="role_name varchar(50)" vertex="1">
+          <mxGeometry height="30" width="106.75771181508281" as="geometry">
+            <mxRectangle height="30" width="106.75771181508281" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="users" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=10;" value="users" vertex="1">
+          <mxGeometry height="191.29232333502796" width="130.80568720379148" x="-460.56872037914695" y="-1336.4006100660906" as="geometry" />
+        </mxCell>
+        <mxCell id="users-row1" parent="users" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="130.80568720379148" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="users-row1-pk" parent="users-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="users-row1-text" parent="users-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="100.80568720379148" x="30" as="geometry">
+            <mxRectangle height="30" width="100.80568720379148" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="users-row2" parent="users" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="130.80568720379148" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="users-row2-text" parent="users-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="email varchar(255) NOT NULL" vertex="1">
+          <mxGeometry height="30" width="130.80568720379148" as="geometry">
+            <mxRectangle height="30" width="130.80568720379148" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="users-row3" parent="users" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="130.80568720379148" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users-row3-fk" parent="users-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="users-row3-text" parent="users-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="role_id int → roles" vertex="1">
+          <mxGeometry height="30" width="100.80568720379148" x="30" as="geometry">
+            <mxRectangle height="30" width="100.80568720379148" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patients" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;fontSize=10;" value="patients" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-820.2843601895734" y="-1107.5038129130655" as="geometry" />
+        </mxCell>
+        <mxCell id="patients-row1" parent="patients" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="patients-row1-pk" parent="patients-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patients-row1-text" parent="patients-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patients-row2" parent="patients" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="patients-row2-fk" parent="patients-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patients-row2-text" parent="patients-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="user_id int → users" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patients-row3" parent="patients" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="patients-row3-text" parent="patients-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_number, name, phone..." vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" as="geometry">
+            <mxRectangle height="30" width="141.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctors" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;fontSize=10;" value="doctors" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-264.3601895734597" y="-835.0076258261312" as="geometry" />
+        </mxCell>
+        <mxCell id="doctors-row1" parent="doctors" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="doctors-row1-pk" parent="doctors-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctors-row1-text" parent="doctors-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctors-row2" parent="doctors" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="doctors-row2-fk" parent="doctors-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctors-row2-text" parent="doctors-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="user_id int → users" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctors-row3" parent="doctors" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="doctors-row3-text" parent="doctors-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_number, specialization..." vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" as="geometry">
+            <mxRectangle height="30" width="141.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialties" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;fontSize=10;" value="specialties" vertex="1">
+          <mxGeometry height="143.46924250127097" width="109.0047393364929" x="-139.00473933649278" y="-290.01525165226235" as="geometry" />
+        </mxCell>
+        <mxCell id="specialties-row1" parent="specialties" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="109.0047393364929" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="specialties-row1-pk" parent="specialties-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialties-row1-text" parent="specialties-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="79.0047393364929" x="30" as="geometry">
+            <mxRectangle height="30" width="79.0047393364929" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialties-row2" parent="specialties" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="109.0047393364929" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="specialties-row2-text" parent="specialties-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="sname varchar(50)" vertex="1">
+          <mxGeometry height="30" width="109.0047393364929" as="geometry">
+            <mxRectangle height="30" width="109.0047393364929" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="schedules" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=10;" value="schedules" vertex="1">
+          <mxGeometry height="191.29232333502796" width="148.57819905213273" x="-678.5781990521326" y="-911.3065582104728" as="geometry" />
+        </mxCell>
+        <mxCell id="schedules-row1" parent="schedules" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="148.57819905213273" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="schedules-row1-pk" parent="schedules-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="schedules-row1-text" parent="schedules-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="scheduleid int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="118.57819905213273" x="30" as="geometry">
+            <mxRectangle height="30" width="118.57819905213273" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="schedules-row2" parent="schedules" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="148.57819905213273" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="schedules-row2-fk" parent="schedules-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="schedules-row2-text" parent="schedules-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="118.57819905213273" x="30" as="geometry">
+            <mxRectangle height="30" width="118.57819905213273" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="schedules-row3" parent="schedules" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="148.57819905213273" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="schedules-row3-text" parent="schedules-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="scheduledate, scheduletime" vertex="1">
+          <mxGeometry height="30" width="148.57819905213273" as="geometry">
+            <mxRectangle height="30" width="148.57819905213273" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;fontSize=10;" value="appointments" vertex="1">
+          <mxGeometry height="239.11540416878495" width="141.70616113744074" x="-624.0758293838862" y="-279.11540416878483" as="geometry" />
+        </mxCell>
+        <mxCell id="appointments-row1" parent="appointments" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="appointments-row1-pk" parent="appointments-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row1-text" parent="appointments-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row2" parent="appointments" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="appointments-row2-fk" parent="appointments-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row2-text" parent="appointments-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row3" parent="appointments" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="appointments-row3-fk" parent="appointments-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row3-text" parent="appointments-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row4" parent="appointments" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="appointments-row4-fk" parent="appointments-row4" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appointments-row4-text" parent="appointments-row4" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="schedule_id int → schedules" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;fontSize=10;" value="medical_records" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-1180" y="-954.9059481443823" as="geometry" />
+        </mxCell>
+        <mxCell id="medical_records-row1" parent="medical_records" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="medical_records-row1-pk" parent="medical_records-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records-row1-text" parent="medical_records-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records-row2" parent="medical_records" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="medical_records-row2-fk" parent="medical_records-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records-row2-text" parent="medical_records-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records-row3" parent="medical_records" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="medical_records-row3-fk" parent="medical_records-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="medical_records-row3-text" parent="medical_records-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="laboratory_results" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#000000;fontSize=10;" value="laboratory_results" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-716.7298578199052" y="-704.2094560244026" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-row1" parent="laboratory_results" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-row1-pk" parent="lab-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-row1-text" parent="lab-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-row2" parent="laboratory_results" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-row2-fk" parent="lab-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-row2-text" parent="lab-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-row3" parent="laboratory_results" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-row3-fk" parent="lab-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-row3-text" parent="lab-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;fontSize=10;" value="prescriptions" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-1016.4928909952607" y="-584.3111337061515" as="geometry" />
+        </mxCell>
+        <mxCell id="prescriptions-row1" parent="prescriptions" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prescriptions-row1-pk" parent="prescriptions-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions-row1-text" parent="prescriptions-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions-row2" parent="prescriptions" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="prescriptions-row2-fk" parent="prescriptions-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions-row2-text" parent="prescriptions-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions-row3" parent="prescriptions" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="prescriptions-row3-fk" parent="prescriptions-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="prescriptions-row3-text" parent="prescriptions-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge_summaries" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;fontSize=10;" value="discharge_summaries" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-607.7251184834123" y="-1172.90289781393" as="geometry" />
+        </mxCell>
+        <mxCell id="discharge-row1" parent="discharge_summaries" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="discharge-row1-pk" parent="discharge-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge-row1-text" parent="discharge-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge-row2" parent="discharge_summaries" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="discharge-row2-fk" parent="discharge-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge-row2-text" parent="discharge-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge-row3" parent="discharge_summaries" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="discharge-row3-fk" parent="discharge-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discharge-row3-text" parent="discharge-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="doctor_id int → doctors" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nursing_notes" parent="1" style="shape=table;startSize=27;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#000000;fontSize=10;" value="nursing_notes" vertex="1">
+          <mxGeometry height="191.29232333502796" width="141.70616113744074" x="-1087.345971563981" y="-1227.4021352313168" as="geometry" />
+        </mxCell>
+        <mxCell id="nn-row1" parent="nursing_notes" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="27" as="geometry" />
+        </mxCell>
+        <mxCell id="nn-row1-pk" parent="nn-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontStyle=1;fontSize=10;" value="PK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nn-row1-text" parent="nn-row1" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontStyle=5;fontSize=10;" value="id int NOT NULL" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nn-row2" parent="nursing_notes" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="nn-row2-fk" parent="nn-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nn-row2-text" parent="nn-row2" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="patient_id int → patients" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nn-row3" parent="nursing_notes" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=10;" value="" vertex="1">
+          <mxGeometry height="30" width="141.70616113744074" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="nn-row3-fk" parent="nn-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontSize=10;" value="FK" vertex="1">
+          <mxGeometry height="30" width="30" as="geometry">
+            <mxRectangle height="30" width="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nn-row3-text" parent="nn-row3" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;fontSize=10;" value="nurse_id int → nurses" vertex="1">
+          <mxGeometry height="30" width="111.70616113744074" x="30" as="geometry">
+            <mxRectangle height="30" width="111.70616113744074" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-users-roles" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0;exitY=0.3;entryX=1;entryY=0.5;fontSize=10;" target="roles">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-users-patients" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0;exitY=0.7;entryX=0.5;entryY=0;fontSize=10;" target="patients">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-624.0758293838862" y="-377.21403152008133" as="sourcePoint" />
+            <mxPoint x="-754.8815165876778" y="-377.21403152008133" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-users-doctors" edge="1" parent="1" source="users" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;" target="doctors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctors-specialties" edge="1" parent="1" source="doctors" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;" target="specialties">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-doctors-schedules" edge="1" parent="1" source="doctors" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0;exitY=0.7;entryX=0.5;entryY=0;fontSize=10;" target="schedules">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-607.7251184834123" y="-93.81799694966935" as="sourcePoint" />
+            <mxPoint x="-760.3317535545024" y="-93.81799694966935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-appointments" edge="1" parent="1" source="patients" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.5;exitY=1;entryX=0;entryY=0.4;fontSize=10;" target="appointments">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-754.8815165876778" y="-148.31723436705647" as="sourcePoint" />
+            <mxPoint x="-624.0758293838862" y="69.67971530249133" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-doctors-appointments" edge="1" parent="1" source="doctors" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;" target="appointments">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-536.872037914692" y="-148.31723436705647" as="sourcePoint" />
+            <mxPoint x="-553.222748815166" y="-28.41891204880517" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-schedules-appointments" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=1;exitY=0.5;fontSize=10;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-489" y="-816" />
+              <mxPoint x="-489" y="-500" />
+              <mxPoint x="-635" y="-500" />
+              <mxPoint x="-635" y="-310" />
+              <mxPoint x="-601" y="-310" />
+            </Array>
+            <mxPoint x="-530.9999999999998" y="-815.6603965429588" as="sourcePoint" />
+            <mxPoint x="-601" y="-280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-medical" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-820.3334123222749" y="-1009.4051855617691" as="sourcePoint" />
+            <mxPoint x="-1114.6462085308058" y="-954.9059481443823" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-lab" edge="1" parent="1" source="patients" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.8;exitY=1;entryX=0;entryY=0.4;fontSize=10;" target="laboratory_results">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-712.3696682464456" y="-148.31723436705647" as="sourcePoint" />
+            <mxPoint x="-624.0758293838862" y="320.376207422471" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-prescriptions" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;entryX=0.5;entryY=0;fontSize=10;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-820" y="-966" as="sourcePoint" />
+            <mxPoint x="-946.7298578199052" y="-584.3111337061515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-discharge" edge="1" parent="1" source="patients" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=1;exitY=0.75;entryX=0;entryY=0.4;exitDx=0;exitDy=0;fontSize=10;" target="discharge_summaries">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-655.438596491228" y="-963.8552966045006" />
+              <mxPoint x="-655.438596491228" y="-1006.045082202201" />
+              <mxPoint x="-643.3333333333334" y="-1006.045082202201" />
+              <mxPoint x="-643.3333333333334" y="-1096.1778059791063" />
+            </Array>
+            <mxPoint x="-712.3696682464456" y="-148.31723436705647" as="sourcePoint" />
+            <mxPoint x="-624.0758293838862" y="581.9725470259277" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-patients-nursing" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;rounded=0;curved=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;" target="nn-row2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-820.2843601895734" y="-1031.2048805287238" />
+              <mxPoint x="-945.6398104265403" y="-1031.2048805287238" />
+            </Array>
+            <mxPoint x="-820.2843601895734" y="-1025.8530554143365" as="sourcePoint" />
+            <mxPoint x="-1087.345971563981" y="-1287.4493950177937" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

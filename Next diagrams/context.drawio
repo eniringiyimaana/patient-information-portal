@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="UICT Library Context" id="library-context">
+    <mxGraphModel dx="1303" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" value="&lt;b&gt;UICT Library Management System - Context Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="700" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;shadow=1;" value="&lt;b&gt;Students&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.3076923076923" width="167.04545454545453" x="100" y="250.76923076923077" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;shadow=1;" value="&lt;b&gt;Library Staff&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.3076923076923" width="167.04545454545453" x="422.1590909090909" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;shadow=1;" value="&lt;b&gt;Administrator&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.3076923076923" width="167.04545454545453" x="744.3181818181818" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;shadow=1;" value="&lt;b&gt;AI System&lt;br&gt;(Gemini)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.3076923076923" width="167.04545454545453" x="982.9545454545454" y="398.46153846153845" as="geometry" />
+        </mxCell>
+        <mxCell id="external" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;shadow=1;" value="&lt;b&gt;External&lt;br&gt;Researchers&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92.3076923076923" width="167.04545454545453" x="744.3181818181818" y="767.6923076923077" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;shadow=1;strokeWidth=2;" value="&lt;b&gt;UICT Library&lt;br&gt;Chatbot System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110.76923076923077" width="238.63636363636363" x="493.75" y="453.84615384615387" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-students1" edge="1" parent="1" source="students" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="system" value="Ask Question">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="422.1590909090909" y="343.0769230769231" />
+              <mxPoint x="422.1590909090909" y="490.7692307692308" />
+            </Array>
+            <mxPoint x="183.52272727272725" y="343.0769230769231" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-students2" edge="1" parent="1" source="system" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" target="students" value="Get Answer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350.5681818181818" y="509.2307692307692" />
+              <mxPoint x="350.5681818181818" y="398.46153846153845" />
+            </Array>
+            <mxPoint x="493.75" y="509.2307692307692" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-staff1" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="system" value="Manage FAQs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="553.4090909090909" y="398.46153846153845" />
+            </Array>
+            <mxPoint x="505.6818181818182" y="232.30769230769232" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-staff2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="FAQs Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.4090909090909" y="287.69230769230774" />
+              <mxPoint x="463.6818181818182" y="287.69230769230774" />
+            </Array>
+            <mxPoint x="511.4000000000001" y="453.8461538461538" as="sourcePoint" />
+            <mxPoint x="463.70000000000005" y="232.30769230769226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-admin1" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="system" value="Manage System">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.3863636363636" y="398.46153846153845" />
+            </Array>
+            <mxPoint x="827.840909090909" y="232.30769230769232" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-admin2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="Reports / Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="689.3863636363636" y="287.69230769230774" />
+              <mxPoint x="784.840909090909" y="287.69230769230774" />
+            </Array>
+            <mxPoint x="689.3863636363635" y="453.8461538461538" as="sourcePoint" />
+            <mxPoint x="784.8000000000002" y="232.30769230769226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ai1" edge="1" parent="1" source="system" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ai" value="Query AI">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="875.5681818181818" y="490.7692307692308" />
+              <mxPoint x="875.5681818181818" y="444.61538461538464" />
+            </Array>
+            <mxPoint x="732.3863636363636" y="490.7692307692308" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ai2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="AI Response">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="921" y="485" />
+              <mxPoint x="921" y="549" />
+            </Array>
+            <mxPoint x="983.9545454545455" y="484.70000000000005" as="sourcePoint" />
+            <mxPoint x="733.3863636363635" y="549.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-external1" edge="1" parent="1" source="external" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="system" value="Access Library">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="827.840909090909" y="675.3846153846154" />
+              <mxPoint x="732.3863636363636" y="675.3846153846154" />
+              <mxPoint x="732.3863636363636" y="564.6153846153846" />
+            </Array>
+            <mxPoint x="827.840909090909" y="767.6923076923077" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-external2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="Access Granted">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="633.6590909090909" y="712.3076923076924" />
+              <mxPoint x="776.840909090909" y="712.3076923076924" />
+            </Array>
+            <mxPoint x="633.7" y="564.6153846153845" as="sourcePoint" />
+            <mxPoint x="776.8000000000002" y="767.6923076923076" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

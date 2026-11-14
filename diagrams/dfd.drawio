@@ -1,0 +1,238 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="HMIS DFD Level 1 - Simplified" id="hmis-dfd-simple">
+    <mxGraphModel dx="1372" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" value="&lt;b&gt;HMIS - Hospital Management Information System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="700" x="350" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="dsx6V7PAyU4w61c3dJGv-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Patient" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="process1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="&lt;b&gt;1.0 Patient&lt;br&gt;Management&lt;/b&gt;" vertex="1">
+          <mxGeometry height="127.34693877551021" width="183.495145631068" x="126.93203883495119" y="504.48979591836735" as="geometry" />
+        </mxCell>
+        <mxCell id="process2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;2.0 Appointment&lt;br&gt;Management&lt;/b&gt;" vertex="1">
+          <mxGeometry height="127.34693877551021" width="183.495145631068" x="383.8252427184464" y="504.48979591836735" as="geometry" />
+        </mxCell>
+        <mxCell id="process3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="&lt;b&gt;3.0 Medical&lt;br&gt;Records&lt;/b&gt;" vertex="1">
+          <mxGeometry height="127.34693877551021" width="183.495145631068" x="640.7184466019417" y="504.48979591836735" as="geometry" />
+        </mxCell>
+        <mxCell id="process4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="&lt;b&gt;4.0 Lab &amp;&lt;br&gt;Pharmacy&lt;/b&gt;" vertex="1">
+          <mxGeometry height="127.34693877551021" width="183.495145631068" x="897.6116504854368" y="504.48979591836735" as="geometry" />
+        </mxCell>
+        <mxCell id="process5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;5.0 System&lt;br&gt;Admin&lt;/b&gt;" vertex="1">
+          <mxGeometry height="127.34693877551021" width="183.495145631068" x="1154.504854368932" y="504.48979591836735" as="geometry" />
+        </mxCell>
+        <mxCell id="ds2" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" value="&lt;b&gt;D2&lt;br&gt;Patients&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="261.4951456310677" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="ds3" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;b&gt;D3&lt;br&gt;Appointments&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="396.05825242718424" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="ds4" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;D4&lt;br&gt;Medical&lt;br&gt;Records&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="530.6213592233007" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="ds5" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;D5&lt;br&gt;Lab&lt;br&gt;Results&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="665.1844660194173" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="ds6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" value="&lt;b&gt;D6&lt;br&gt;Prescriptions&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="799.7475728155338" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="ds7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;b&gt;D7&lt;br&gt;Settings&lt;/b&gt;" vertex="1">
+          <mxGeometry height="148.57142857142858" width="85.63106796116506" x="934.3106796116504" y="971.4285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-p1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process1" value="Register /&lt;br&gt;Update Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218.67961165048519" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="78" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process2" value="Book&lt;br&gt;Appointment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475.57281553398036" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="78" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process3" value="View&lt;br&gt;Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.4660194174756" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="78" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-d1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process2" value="Manage&lt;br&gt;Appointments">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475.57281553398036" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="322.6601941747573" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-d2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process3" value="Create /&lt;br&gt;Update Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.4660194174756" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="322.6601941747573" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-d3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process4" value="Request Lab&lt;br&gt;/ Prescribe">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="989.3592233009707" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="322.6601941747573" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-n1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process3" value="Record&lt;br&gt;Vitals">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.4660194174756" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="567.3203883495146" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-l1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process4" value="Process&lt;br&gt;Tests">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="989.3592233009707" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="811.9805825242717" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-a1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="process5" value="Manage&lt;br&gt;System">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1246.252427184466" y="377.14285714285717" />
+            </Array>
+            <mxPoint x="1056.640776699029" y="207.3469387755102" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p1-ds2" edge="1" parent="1" source="process1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ds2" value="Patient Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="304.31067961165024" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="310.4271844660192" y="631.8367346938776" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p2-ds3" edge="1" parent="1" source="process2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ds3" value="Appointment&lt;br&gt;Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="438.8737864077668" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="475.57281553398036" y="631.8367346938776" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p3-ds4" edge="1" parent="1" source="process3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ds4" value="Medical&lt;br&gt;Records">
+          <mxGeometry relative="1" x="-0.4858" y="18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="573.4368932038833" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="732.4660194174756" y="631.8367346938776" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p4-ds5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" value="Lab&lt;br&gt;Results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="707.9999999999998" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="989.3684210526317" y="631.8367346938776" as="sourcePoint" />
+            <mxPoint x="708" y="971.4285714285716" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p4-ds6" edge="1" parent="1" source="process4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ds6" value="Prescription&lt;br&gt;Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="842.5631067961164" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="989.3592233009707" y="631.8367346938776" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-p5-ds7" edge="1" parent="1" source="process5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;" target="ds7" value="Settings&lt;br&gt;Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="977.1262135922328" y="865.3061224489797" />
+            </Array>
+            <mxPoint x="1246.252427184466" y="631.8367346938776" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds2-p1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="Patient Info">
+          <mxGeometry relative="1" x="0.3973" y="11" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="276.31067961165024" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="276.3157894736844" y="971.4285714285716" as="sourcePoint" />
+            <mxPoint x="190.63157894736833" y="631.8367346938776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds3-p2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="Appointment Info">
+          <mxGeometry relative="1" x="0.372" y="-19" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="461.8737864077668" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="461.9473684210527" y="971.4285714285716" as="sourcePoint" />
+            <mxPoint x="498.57894736842104" y="631.8367346938776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds4-p3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" value="Record Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="547.4368932038833" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="547.3684210526317" y="971.4285714285716" as="sourcePoint" />
+            <mxPoint x="706.4210526315792" y="631.8367346938776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds5-p4" edge="1" parent="1" source="ds5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" target="process4" value="Lab Results">
+          <mxGeometry relative="1" x="-0.1246" y="12" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="707.9999999999998" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="707.9999999999998" y="971.4285714285714" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds6-p4" edge="1" parent="1" source="ds6" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" target="process4" value="Prescription Info">
+          <mxGeometry relative="1" x="-0.4185" y="33" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="842.5631067961164" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="842.5631067961164" y="971.4285714285714" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ds7-p5" edge="1" parent="1" source="ds7" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;" target="process5" value="Settings Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="977.1262135922328" y="801.6326530612245" />
+            </Array>
+            <mxPoint x="977.1262135922328" y="971.4285714285714" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dsx6V7PAyU4w61c3dJGv-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Admin" vertex="1">
+          <mxGeometry height="127.34693877551021" width="146.79611650485438" x="983.2427184466019" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dsx6V7PAyU4w61c3dJGv-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Lab Technician" vertex="1">
+          <mxGeometry height="127.34693877551021" width="146.79611650485438" x="738.5825242718445" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dsx6V7PAyU4w61c3dJGv-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Nurse" vertex="1">
+          <mxGeometry height="127.34693877551021" width="146.79611650485438" x="493.9223300970871" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dsx6V7PAyU4w61c3dJGv-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Doctor" vertex="1">
+          <mxGeometry height="127.34693877551021" width="146.79611650485438" x="249.26213592232983" y="96.9795918367347" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

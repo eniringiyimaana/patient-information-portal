@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="HMIS Context Diagram" id="hmis-context-clean">
+    <mxGraphModel dx="1303" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" value="&lt;b&gt;HMIS Context Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="500" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" value="Hospital Management Information System" vertex="1">
+          <mxGeometry height="30" width="500" x="350" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;shadow=1;" value="&lt;b&gt;Patients&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="100" y="249.23076923076923" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;shadow=1;" value="&lt;b&gt;Doctors&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="428.2954545454546" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;shadow=1;" value="&lt;b&gt;Nurses&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="732.2727272727274" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;shadow=1;" value="&lt;b&gt;Lab &amp; Pharmacy&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="999.7727272727274" y="358.46153846153845" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;shadow=1;" value="&lt;b&gt;Administrators&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="732.2727272727274" y="758.974358974359" as="geometry" />
+        </mxCell>
+        <mxCell id="records" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;shadow=1;" value="&lt;b&gt;Records&lt;br&gt;Officers&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="428.2954545454546" y="758.974358974359" as="geometry" />
+        </mxCell>
+        <mxCell id="finance" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;shadow=1;" value="&lt;b&gt;Finance&lt;br&gt;Department&lt;/b&gt;" vertex="1">
+          <mxGeometry height="91.02564102564104" width="170.22727272727275" x="100" y="758.974358974359" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;shadow=1;strokeWidth=2;" value="&lt;b&gt;HMIS&lt;/b&gt;&lt;br&gt;Hospital Management&lt;br&gt;Information System" vertex="1">
+          <mxGeometry height="127.43589743589745" width="267.50000000000006" x="513.409090909091" y="449.4871794871795" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-patient-system1" edge="1" parent="1" source="patient" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#d79b00;" target="system" value="Registration&lt;br&gt;Appointments">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440.4545454545455" y="340.2564102564103" />
+              <mxPoint x="440.4545454545455" y="485.89743589743586" />
+            </Array>
+            <mxPoint x="185.11363636363637" y="340.2564102564103" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-patient1" edge="1" parent="1" source="system" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#d79b00;" target="patient" value="Confirmation&lt;br&gt;Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="391.8181818181818" y="522.3076923076924" />
+              <mxPoint x="391.8181818181818" y="394.8717948717949" />
+            </Array>
+            <mxPoint x="513.409090909091" y="522.3076923076924" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-doctor-system1" edge="1" parent="1" source="doctor" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#9673a6;" target="system" value="Medical Records&lt;br&gt;Prescriptions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="574.2045454545455" y="394.8717948717949" />
+            </Array>
+            <mxPoint x="513.409090909091" y="231.02564102564105" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-doctor1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#9673a6;" value="Patient Info&lt;br&gt;Lab Results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="528.2045454545455" y="285.64102564102564" />
+              <mxPoint x="467.409090909091" y="285.64102564102564" />
+            </Array>
+            <mxPoint x="528.2" y="449.48717948717945" as="sourcePoint" />
+            <mxPoint x="467.4000000000001" y="231.025641025641" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-nurse-system1" edge="1" parent="1" source="nurse" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#b85450;" target="system" value="Vital Signs&lt;br&gt;Nursing Notes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732.2727272727274" y="394.8717948717949" />
+            </Array>
+            <mxPoint x="817.3863636363636" y="231.02564102564105" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-nurse1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#b85450;" value="Patient Status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="718.2727272727274" y="285.64102564102564" />
+              <mxPoint x="803.3863636363636" y="285.64102564102564" />
+            </Array>
+            <mxPoint x="718.3" y="449.48717948717945" as="sourcePoint" />
+            <mxPoint x="803.4000000000001" y="231.025641025641" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-lab-system1" edge="1" parent="1" source="lab" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#82b366;" target="system" value="Test Results&lt;br&gt;Dispense">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="866.0227272727274" y="449.4871794871795" />
+              <mxPoint x="866.0227272727274" y="485.89743589743586" />
+            </Array>
+            <mxPoint x="999.7727272727274" y="449.4871794871795" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-lab1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#82b366;" value="Test Requests&lt;br&gt;Prescriptions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="915.659090909091" y="540.3076923076924" />
+              <mxPoint x="915.659090909091" y="412.8717948717949" />
+            </Array>
+            <mxPoint x="781.909090909091" y="540.3" as="sourcePoint" />
+            <mxPoint x="1000.7727272727275" y="412.9000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-admin-system1" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#6c8ebf;" target="system" value="User Management&lt;br&gt;System Config">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="817.3863636363636" y="667.9487179487179" />
+              <mxPoint x="780.909090909091" y="667.9487179487179" />
+              <mxPoint x="780.909090909091" y="576.9230769230769" />
+            </Array>
+            <mxPoint x="817.3863636363636" y="758.974358974359" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-admin1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#6c8ebf;" value="Reports&lt;br&gt;Audit Logs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="713.2727272727274" y="704.3589743589744" />
+              <mxPoint x="798.3863636363636" y="704.3589743589744" />
+            </Array>
+            <mxPoint x="713.3" y="576.9230769230769" as="sourcePoint" />
+            <mxPoint x="798.4000000000001" y="758.9743589743589" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-records-system1" edge="1" parent="1" source="records" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#82b366;" target="system" value="Archive &amp; Manage&lt;br&gt;Records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513.409090909091" y="667.9487179487179" />
+              <mxPoint x="574.2045454545455" y="667.9487179487179" />
+              <mxPoint x="574.2045454545455" y="576.9230769230769" />
+            </Array>
+            <mxPoint x="513.409090909091" y="758.974358974359" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-records1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#82b366;" value="Record Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="633.5227272727273" y="704.3589743589744" />
+              <mxPoint x="548.409090909091" y="704.3589743589744" />
+            </Array>
+            <mxPoint x="633.5" y="576.9230769230769" as="sourcePoint" />
+            <mxPoint x="548.4000000000001" y="758.9743589743589" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-finance-system1" edge="1" parent="1" source="finance" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;fontSize=11;fontColor=#d6b656;" target="system" value="Payments&lt;br&gt;Billing">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="185.11363636363637" y="667.9487179487179" />
+              <mxPoint x="440.4545454545455" y="667.9487179487179" />
+              <mxPoint x="440.4545454545455" y="576.9230769230769" />
+            </Array>
+            <mxPoint x="185.11363636363637" y="758.974358974359" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-system-finance1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;dashed=1;endFill=0;fontSize=11;fontColor=#d6b656;" value="Financial&lt;br&gt;Reports">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.3409090909091" y="576.9230769230769" />
+              <mxPoint x="389.3409090909091" y="704.3589743589744" />
+              <mxPoint x="219.11363636363637" y="704.3589743589744" />
+            </Array>
+            <mxPoint x="681.2" y="576.9230769230769" as="sourcePoint" />
+            <mxPoint x="219.0999999999999" y="758.9743589743589" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
